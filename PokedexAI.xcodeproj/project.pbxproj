@@ -1,0 +1,580 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		1DE0A6AB2DBF2A7800709736 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1DE0A6952DBF2A7600709736 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1DE0A69C2DBF2A7600709736;
+			remoteInfo = PokedexAI;
+		};
+		1DE0A6B52DBF2A7800709736 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1DE0A6952DBF2A7600709736 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1DE0A69C2DBF2A7600709736;
+			remoteInfo = PokedexAI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1DE0A69D2DBF2A7600709736 /* PokedexAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PokedexAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DE0A6AA2DBF2A7800709736 /* PokedexAITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PokedexAITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DE0A6B42DBF2A7800709736 /* PokedexAIUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PokedexAIUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1DE0A6DC2DBF48E400709736 /* Exceptions for "PokedexAI" folder in "PokedexAI" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1DE0A69C2DBF2A7600709736 /* PokedexAI */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1DE0A69F2DBF2A7600709736 /* PokedexAI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1DE0A6DC2DBF48E400709736 /* Exceptions for "PokedexAI" folder in "PokedexAI" target */,
+			);
+			path = PokedexAI;
+			sourceTree = "<group>";
+		};
+		1DE0A6AD2DBF2A7800709736 /* PokedexAITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PokedexAITests;
+			sourceTree = "<group>";
+		};
+		1DE0A6B72DBF2A7800709736 /* PokedexAIUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PokedexAIUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1DE0A69A2DBF2A7600709736 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DE0A6A72DBF2A7800709736 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DE0A6B12DBF2A7800709736 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1DE0A6942DBF2A7600709736 = {
+			isa = PBXGroup;
+			children = (
+				1DE0A69F2DBF2A7600709736 /* PokedexAI */,
+				1DE0A6AD2DBF2A7800709736 /* PokedexAITests */,
+				1DE0A6B72DBF2A7800709736 /* PokedexAIUITests */,
+				1DE0A69E2DBF2A7600709736 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1DE0A69E2DBF2A7600709736 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1DE0A69D2DBF2A7600709736 /* PokedexAI.app */,
+				1DE0A6AA2DBF2A7800709736 /* PokedexAITests.xctest */,
+				1DE0A6B42DBF2A7800709736 /* PokedexAIUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1DE0A69C2DBF2A7600709736 /* PokedexAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DE0A6BE2DBF2A7800709736 /* Build configuration list for PBXNativeTarget "PokedexAI" */;
+			buildPhases = (
+				1DE0A6992DBF2A7600709736 /* Sources */,
+				1DE0A69A2DBF2A7600709736 /* Frameworks */,
+				1DE0A69B2DBF2A7600709736 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1DE0A69F2DBF2A7600709736 /* PokedexAI */,
+			);
+			name = PokedexAI;
+			packageProductDependencies = (
+			);
+			productName = PokedexAI;
+			productReference = 1DE0A69D2DBF2A7600709736 /* PokedexAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1DE0A6A92DBF2A7800709736 /* PokedexAITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DE0A6C12DBF2A7800709736 /* Build configuration list for PBXNativeTarget "PokedexAITests" */;
+			buildPhases = (
+				1DE0A6A62DBF2A7800709736 /* Sources */,
+				1DE0A6A72DBF2A7800709736 /* Frameworks */,
+				1DE0A6A82DBF2A7800709736 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1DE0A6AC2DBF2A7800709736 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1DE0A6AD2DBF2A7800709736 /* PokedexAITests */,
+			);
+			name = PokedexAITests;
+			packageProductDependencies = (
+			);
+			productName = PokedexAITests;
+			productReference = 1DE0A6AA2DBF2A7800709736 /* PokedexAITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		1DE0A6B32DBF2A7800709736 /* PokedexAIUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DE0A6C42DBF2A7800709736 /* Build configuration list for PBXNativeTarget "PokedexAIUITests" */;
+			buildPhases = (
+				1DE0A6B02DBF2A7800709736 /* Sources */,
+				1DE0A6B12DBF2A7800709736 /* Frameworks */,
+				1DE0A6B22DBF2A7800709736 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1DE0A6B62DBF2A7800709736 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1DE0A6B72DBF2A7800709736 /* PokedexAIUITests */,
+			);
+			name = PokedexAIUITests;
+			packageProductDependencies = (
+			);
+			productName = PokedexAIUITests;
+			productReference = 1DE0A6B42DBF2A7800709736 /* PokedexAIUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1DE0A6952DBF2A7600709736 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					1DE0A69C2DBF2A7600709736 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					1DE0A6A92DBF2A7800709736 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 1DE0A69C2DBF2A7600709736;
+					};
+					1DE0A6B32DBF2A7800709736 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 1DE0A69C2DBF2A7600709736;
+					};
+				};
+			};
+			buildConfigurationList = 1DE0A6982DBF2A7600709736 /* Build configuration list for PBXProject "PokedexAI" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1DE0A6942DBF2A7600709736;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1DE0A69E2DBF2A7600709736 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1DE0A69C2DBF2A7600709736 /* PokedexAI */,
+				1DE0A6A92DBF2A7800709736 /* PokedexAITests */,
+				1DE0A6B32DBF2A7800709736 /* PokedexAIUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1DE0A69B2DBF2A7600709736 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DE0A6A82DBF2A7800709736 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DE0A6B22DBF2A7800709736 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1DE0A6992DBF2A7600709736 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DE0A6A62DBF2A7800709736 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DE0A6B02DBF2A7800709736 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1DE0A6AC2DBF2A7800709736 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1DE0A69C2DBF2A7600709736 /* PokedexAI */;
+			targetProxy = 1DE0A6AB2DBF2A7800709736 /* PBXContainerItemProxy */;
+		};
+		1DE0A6B62DBF2A7800709736 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1DE0A69C2DBF2A7600709736 /* PokedexAI */;
+			targetProxy = 1DE0A6B52DBF2A7800709736 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1DE0A6BC2DBF2A7800709736 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = XRH8B7436V;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1DE0A6BD2DBF2A7800709736 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = XRH8B7436V;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1DE0A6BF2DBF2A7800709736 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XRH8B7436V;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PokedexAI/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need to record your voice (Pokémon cries) to recognize them";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = larguello365.PokedexAI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1DE0A6C02DBF2A7800709736 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XRH8B7436V;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PokedexAI/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need to record your voice (Pokémon cries) to recognize them";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = larguello365.PokedexAI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1DE0A6C22DBF2A7800709736 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XRH8B7436V;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = larguello365.PokedexAITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PokedexAI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PokedexAI";
+			};
+			name = Debug;
+		};
+		1DE0A6C32DBF2A7800709736 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XRH8B7436V;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = larguello365.PokedexAITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PokedexAI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PokedexAI";
+			};
+			name = Release;
+		};
+		1DE0A6C52DBF2A7800709736 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XRH8B7436V;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = larguello365.PokedexAIUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PokedexAI;
+			};
+			name = Debug;
+		};
+		1DE0A6C62DBF2A7800709736 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XRH8B7436V;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = larguello365.PokedexAIUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PokedexAI;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1DE0A6982DBF2A7600709736 /* Build configuration list for PBXProject "PokedexAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DE0A6BC2DBF2A7800709736 /* Debug */,
+				1DE0A6BD2DBF2A7800709736 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1DE0A6BE2DBF2A7800709736 /* Build configuration list for PBXNativeTarget "PokedexAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DE0A6BF2DBF2A7800709736 /* Debug */,
+				1DE0A6C02DBF2A7800709736 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1DE0A6C12DBF2A7800709736 /* Build configuration list for PBXNativeTarget "PokedexAITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DE0A6C22DBF2A7800709736 /* Debug */,
+				1DE0A6C32DBF2A7800709736 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1DE0A6C42DBF2A7800709736 /* Build configuration list for PBXNativeTarget "PokedexAIUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DE0A6C52DBF2A7800709736 /* Debug */,
+				1DE0A6C62DBF2A7800709736 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1DE0A6952DBF2A7600709736 /* Project object */;
+}

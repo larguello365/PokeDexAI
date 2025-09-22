@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "name": "Bulbasaur",
+        "types": ["Grass", "Poison"],
+        "imageName": "bulbasaur",
+        "species": "Seed Pokémon",
+        "height": "2'04\"",
+        "weight": "15.2 lbs",
+        "description": "There is a plant seed on its back right from the day this POKéMON is born. The seed slowly grows larger."
+    },
+    {
+        "id": 4,
+        "name": "Charmander",
+        "types": ["Fire"],
+        "imageName": "charmander",
+        "species": "Lizard Pokémon",
+        "height": "2'00\"",
+        "weight": "18.7 lbs",
+        "description": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out."
+    },
+    {
+        "id": 7,
+        "name": "Squirtle",
+        "types": ["Water"],
+        "imageName": "squirtle",
+        "species": "Tiny Turtle Pokémon",
+        "height": "1'08\"",
+        "weight": "19.8 lbs",
+        "description": "When it retracts its long neck into its shell, it squirts out water with vigorous force."
+    },
+    {
+        "id": 25,
+        "name": "Pikachu",
+        "types": ["Electric"],
+        "imageName": "pikachu",
+        "species": "Mouse Pokémon",
+        "height": "1'04\"",
+        "weight": "13.2 lbs",
+        "description": "It has small electric sacs on both its cheeks. If threatened, it looses electric charges from the sacs."
+    },
+    {
+        "id": 39,
+        "name": "Jigglypuff",
+        "types": ["Normal", "Fairy"],
+        "imageName": "jigglypuff",
+        "species": "Ballon Pokémon",
+        "height": "1'08\"",
+        "weight": "12.1 lbs",
+        "description": "It captivates foes with its huge, round eyes, then lulls them to sleep by singing a soothing melody."
+    }
+]
